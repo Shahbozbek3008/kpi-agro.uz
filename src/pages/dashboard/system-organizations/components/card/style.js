@@ -1,0 +1,152 @@
+import styled from "@emotion/styled";
+
+export const CardPanel = styled("div")`
+  border-radius: 16px;
+  border: 1px solid var(--border-action-normal);
+  background: var(--background-surface-default);
+
+  min-height: 188px;
+  padding: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  cursor: pointer;
+  transition: all 0.3s;
+  &:hover {
+    border: 1px solid var(--border-action-normal, #dee0e3);
+    box-shadow: 0px 3px 6px -2px rgba(20, 21, 26, 0.05),
+      0px 10px 16px -3px rgba(20, 21, 26, 0.08);
+  }
+`;
+
+export const Left = styled("div")`
+  width: 75%;
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  position: relative;
+
+  .avatar {
+    width: 120px;
+    height: 120px;
+    flex: none;
+    img {
+      height: auto;
+    }
+    object-fit: contain;
+    flex: none;
+  }
+`;
+export const Right = styled("div")`
+  width: 25%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  border-left: 1px solid var(--border-action-normal);
+  h3 {
+    color: var(--text-status-destructive);
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: 24px;
+    letter-spacing: -0.16px;
+  }
+  h2 {
+    color: var(--text-status-destructive);
+    font-size: 36px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 44px;
+    letter-spacing: -0.648px;
+  }
+`;
+
+export const UserInfo = styled("div")`
+  .badge {
+    color: var(--text-accent-blue-inverted);
+    text-align: center;
+    font-family: "Inter", sans-serif;
+    font-size: 11px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: 14px;
+    text-transform: inherit;
+    border-radius: 6px;
+    background: var(--background-badge-blue);
+    max-width: 300px;
+    height: auto;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    white-space: pre-wrap;
+    span {
+      white-space: pre-wrap;
+      text-align: left;
+      text-overflow: ellipsis;
+      display: -webkit-box;
+      -webkit-line-clamp: 4;
+      -webkit-box-orient: vertical;
+    }
+  }
+  h3 {
+    color: var(--text-base-primary);
+    font-family: "Inter", sans-serif;
+    font-size: 18px;
+    font-style: normal;
+    font-weight: 700;
+    line-height: 26px;
+    letter-spacing: -0.216px;
+    margin-top: 6px;
+  }
+`;
+
+export const Status = styled("div")`
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  margin-top: 24px;
+  p {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    min-width: 145px;
+    span {
+      color: var(--text-base-secondary, rgba(15, 19, 36, 0.6));
+      text-align: center;
+      font-size: 12px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 20px;
+      letter-spacing: -0.07px;
+      &.line {
+        padding-block: 7px;
+        border-bottom: 1px dashed var(--border-base-neutral-subtle);
+        height: 1px;
+        width: 100%;
+        margin-inline: 3px;
+      }
+      &.status-info {
+        color: var(--text-status-info);
+      }
+      &.status-warning {
+        color: var(--text-status-info);
+      }
+      &.status-success {
+        color: var(--text-status-success);
+      }
+      &.status-accent {
+        color: var(--text-accent-purple-accent);
+      }
+    }
+  }
+`;
+
+export const PText = styled("h4")`
+  color: ${(props) => props?.color};
+
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 600;
+  line-height: 24px;
+  letter-spacing: -0.16px;
+  text-transform: uppercase;
+`;

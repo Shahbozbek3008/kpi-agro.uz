@@ -1,0 +1,1 @@
+export { CustomCheckTable } from "./table";

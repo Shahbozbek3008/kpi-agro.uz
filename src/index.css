@@ -1,0 +1,82 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  font-family: "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #fff;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  --white: #fff;
+  --background-surface-success-accent: #26bd6c;
+  --text-status-success: #26bd6c;
+  --text-accent-blue-inverted: #133a9a;
+  --text-status-info: #4778f5;
+  --text-base-secondary: rgba(15, 19, 36, 0.6);
+  --text-base-primary: #14151a;
+  --text-accent-purple-accent: #924fe8;
+  --text-base-tertiary: rgba(13, 17, 38, 0.4);
+  --background-badge-blue: #e3eafd;
+  --text-base-inverted: #fff;
+  --background-surface-default: #fff;
+  --text-status-destructive: #e6483d;
+  --text-status-warning: #f48e2f;
+  --border-action-normal: #dee0e3;
+  --background-button-tertiary: rgba(10, 15, 41, 0.04);
+  --background-surface-neutral-subtle: #e9eaec;
+  --border-base-neutral-subtle: #c8cad0;
+  --background-surface-neutral: #f7f7f8;
+}
+
+body {
+  font-family: "Inter", system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus,
+input:-webkit-autofill:active {
+  -webkit-box-shadow: 0 0 0 30px #f0f4fe inset !important;
+  -webkit-text-fill-color: #14151a;
+}
+
+.mantine-Modal-title {
+  color: red;
+  color: var(--color-surface-Dark-0, #000);
+  font-family: "Inter";
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 28px;
+  letter-spacing: -0.24px;
+}
+ 
+.mantine-Drawer-body{
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 24px;
+}
+.mantine-Drawer-body a{
+  color: var(--text-base-secondary, rgba(15, 19, 36, 0.6));
+  /*text-align: center;*/
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 20px;
+  letter-spacing: -0.07px;
+  text-decoration: none;
+  color: var(--text-base-secondary);
+}
+.mantine-Drawer-body a.active{
+  color: var(--text-status-success);
+}
+

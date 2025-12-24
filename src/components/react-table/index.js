@@ -1,0 +1,1 @@
+export { CustomReactTable } from "./table";

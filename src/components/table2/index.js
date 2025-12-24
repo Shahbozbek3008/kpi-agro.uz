@@ -1,0 +1,1 @@
+export { TableWithForm } from "./table";
